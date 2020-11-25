@@ -1,6 +1,8 @@
 **Too long, didn’t read?**
 Wanna see this tutorial in action? Go down to see a video of a full configuration in 1:30min.
 
+In this tutorial we show you how easy it is to setup a digital GPIO pin of a microcontroller.
+
 ### 1. Go to your device overview and select the board you want to configure
 ### 2. Klick the “Add sensor” button on the right side of the screen
 ![](https://app.autonoma.cloud/github/gpio-0.png)
