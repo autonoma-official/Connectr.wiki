@@ -12,5 +12,5 @@ We want to invite every developer out there to join us building the first open d
 
 Do you want to help students, web developer, and a lot of other interested people joining the embedded army? [Write us a mail](mailto:office@autonoma.cloud), we would be very happy to hear about your thoughts :) 
 
-Here you can see the configuration of pins:
+Here you can see what our editor looks like. It's no rocket science to create new templates with our wizard:
 ![](https://app.autonoma.cloud/github/boardpins.png)
