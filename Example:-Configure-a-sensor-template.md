@@ -1,7 +1,7 @@
 In this tutorial we show you how easy it is to setup a I2C sensor from our sensor database.
 
 ### 1. Go to your device overview and select the board you want to configure
-### 2. Klick the “Add sensor” button on the right side of the screen
+### 2. Click the “Add sensor” button on the right side of the screen
 ![](https://app.autonoma.cloud/github/gpio-0.png)
 ### 3. Choose one of our available templates
 A lot of those templates will follow in the future.
