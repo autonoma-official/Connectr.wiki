@@ -1,6 +1,6 @@
 # Sign up at Autonoma
 
-
+You can create your account [here](https://app.autonoma.cloud/#/user/register)
 
 # Start you ESP
 
