@@ -10,5 +10,7 @@ Basically we break those devices down to the basics: Pins with specific function
 
 We want to invite every developer out there to join us building the first open database of devices!
 
+Do you want to help students, web developer, and a lot of other interested people joining the embedded army? [Write us a mail](mailto:office@autonoma.cloud), we would be very happy to hear about your thoughts :) 
+
 Here you can see the configuration of pins:
 ![](https://app.autonoma.cloud/github/boardpins.png)
