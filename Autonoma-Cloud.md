@@ -7,6 +7,7 @@ How to start
 1. Create a new account on our platform [here](https://app.autonoma.cloud/#/user/register)
 ![](https://app.autonoma.cloud/github/register.png)
 2. Flash your device with our firmware
+You can find the instructions of how to do this [here](https://github.com/autonoma-official/Connectr/wiki/Install-Guide)
 3. Wait for the device to appear on the dashboard
 ![](https://app.autonoma.cloud/github/newdevice.png)
 4. Start configuring your Sensors and GPIOS instantly!
