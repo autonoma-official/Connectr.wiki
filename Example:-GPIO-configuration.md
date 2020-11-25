@@ -9,6 +9,7 @@ In this tutorial we show you how easy it is to setup a digital GPIO pin of a mic
 ### 3. Choose GPIO for a generic setup
 ![](https://app.autonoma.cloud/github/gpio-1.png)
 ### 4. Click on the pin you want to configure.
+We already know which pins are available for this type of configuration. This way we only show you the available pins.
 ![](https://app.autonoma.cloud/github/gpio-2.png)
 ### 5. Choose your options
 **Name:** Choose a speaking name for your input. It is needed to identify the pin afterwards.
