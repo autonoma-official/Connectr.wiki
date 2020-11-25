@@ -2,6 +2,8 @@
 
 You can create your account [here](https://app.autonoma.cloud/#/user/register)
 
+![](https://app.autonoma.cloud/github/register.png)
+
 # Start you ESP
 
 When you have successfully flashed you ESP32 and plugged it in you should see an accesspoint with SSID "Connectr".
