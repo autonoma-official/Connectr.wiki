@@ -38,6 +38,6 @@ To continue in future, we intend to grow the portfolio more and more to create a
 
 We envision, to support until Q3 2021:
 
-    The xx most commonly used **controllers with wifi module** 
+    The most commonly used **controllers with wifi module** 
 
-    The xx most commonly used sensors
+    The 150 most commonly used sensors
