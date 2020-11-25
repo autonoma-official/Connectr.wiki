@@ -20,4 +20,4 @@ Click “Send now” to send the configuration to your microcontroller. After su
 ![](https://app.autonoma.cloud/github/gpio-4.png)
 
 Bonus: Full configuration of a led and a Button in 1:30min
-![](https://app.autonoma.cloud/github/gpio-youtube.png)
+[![](https://app.autonoma.cloud/github/gpio-youtube.png)](https://www.youtube.com/watch?v=MtH-aVeKCJo)
